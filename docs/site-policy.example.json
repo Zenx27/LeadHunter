@@ -1,0 +1,12 @@
+{
+  "sites": [
+    {
+      "origin": "https://salon.example.org",
+      "official": false,
+      "allow_analysis": false,
+      "terms_url": "https://salon.example.org/terms",
+      "reviewed_at": "2026-10-18T00:00:00+00:00",
+      "permission_basis": "Шаблон: замените домен, проверьте принадлежность организации и условия получения, обработки, хранения и экспорта деловых ссылок. Укажите проверенное основание. Не меняйте флаги без проверки."
+    }
+  ]
+}

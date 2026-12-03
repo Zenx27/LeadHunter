@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "database": "../data/leadhunter.sqlite3",
+  "output_dir": "../exports/scheduled",
+  "interval_hours": 24,
+  "first_run_at": null,
+  "city": "Алматы",
+  "category": "beauty",
+  "limit": 30,
+  "threshold": 60,
+  "notify_owner": false
+}

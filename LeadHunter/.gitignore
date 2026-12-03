@@ -1,0 +1,35 @@
+# Python and local tooling
+.venv/
+.venv-macos/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local business data, SQLite sidecars, exports and logs
+data/
+exports/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.xlsx
+*.log
+
+# Local scheduler lock (when a custom database lives outside data/)
+*.automation.lock
